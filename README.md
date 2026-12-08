@@ -100,5 +100,5 @@ Frase del usuario ──► Qwen (interpreta) ──► comprobaciones en Python
 
 ## Autores
 
-- Leila — 
-- *(compañero)* — 
+- Leila Gómez Vallejo
+- Hugo Aguilar Sánchez
