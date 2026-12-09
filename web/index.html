@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111211">
+  <title>Configurador PC</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a href="/" class="wordmark"><span class="mark" aria-hidden="true">⌘</span> Configurador PC</a>
+    <span class="local"><span aria-hidden="true"></span> Aplicación local</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="titulo">
+      <h1 id="titulo">Configura tu <em>PC.</em></h1>
+      <p>Cuéntanos qué necesitas y cuánto quieres gastar.</p>
+    </section>
+    <form id="busqueda">
+      <label class="sr-only" for="consulta">Describe el ordenador que necesitas</label>
+      <div class="composer">
+        <textarea id="consulta" name="consulta" maxlength="800" rows="2" required placeholder="Quiero un PC para jugar por 1.200 €, con gráfica NVIDIA…"></textarea>
+        <div class="composer-actions">
+          <button id="enviar" type="submit"><span id="enviar-texto">Buscar configuración</span> <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <div id="ejemplos" class="examples" aria-label="Consultas de ejemplo">
+        <button type="button" data-frase="Tengo 1200 € para jugar y prefiero NVIDIA.">Juegos · 1.200 €</button>
+        <button type="button" data-frase="Tengo un presupuesto de 1500 € para editar vídeo y necesito al menos 32 GB de RAM.">Edición · 1.500 €</button>
+        <button type="button" data-frase="Busco un ordenador para ofimática por 600 €.">Ofimática · 600 €</button>
+      </div>
+      <div id="presupuesto-extra" class="budget" hidden>
+        <label for="presupuesto">¿Cuál es tu presupuesto máximo en euros?</label>
+        <input id="presupuesto" inputmode="decimal" maxlength="20" placeholder="1200">
+        <button type="submit">Ver configuración <span aria-hidden="true">↗</span></button>
+      </div>
+    </form>
+    <p id="aviso" class="notice" role="status" aria-live="polite"></p>
+    <section id="resultado" class="result" aria-labelledby="resultado-titulo" hidden></section>
+  </main>
+  <footer>Precios del catálogo. Consulta el precio y la disponibilidad en la tienda.</footer>
+</body>
+</html>
