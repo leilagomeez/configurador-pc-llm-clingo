@@ -29,7 +29,12 @@ a { color: inherit; }
   border: 1px solid #68583d; border-radius: 9px; color: var(--gold); background: #211e17;
 }
 .local { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: .79rem; }
-.local span { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.local .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.local select {
+  font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 5px 8px; max-width: 230px;
+}
+.tiempos { margin: 0; padding: 12px clamp(18px, 4vw, 32px) 18px; color: var(--muted); font-size: .78rem; border-top: 1px solid var(--border); font-variant-numeric: tabular-nums; }
 main { width: min(100% - 36px, 880px); margin: 0 auto; flex: 1; }
 .intro { text-align: center; padding-top: clamp(52px, 14vh, 154px); }
 h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }

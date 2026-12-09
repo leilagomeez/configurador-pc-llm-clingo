@@ -8,7 +8,29 @@ const presupuesto = document.querySelector("#presupuesto");
 const resultado = document.querySelector("#resultado");
 const aviso = document.querySelector("#aviso");
 const enviarTexto = document.querySelector("#enviar-texto");
+const selectorModelo = document.querySelector("#modelo");
 const moneda = new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR", useGrouping: "always" });
+
+async function cargarModelos() {
+  try {
+    const respuesta = await fetch("/api/modelos");
+    const datos = await respuesta.json();
+    const lista = datos.modelos.length ? datos.modelos : [{ id: datos.actual, cargado: null }];
+    if (!lista.some((m) => m.id === datos.actual)) lista.unshift({ id: datos.actual, cargado: null });
+    selectorModelo.replaceChildren(...lista.map((m) => {
+      const opcion = elemento("option", m.cargado === false ? `${m.id} (no cargado)` : m.id);
+      opcion.value = m.id;
+      opcion.selected = m.id === datos.actual;
+      return opcion;
+    }));
+  } catch {
+    /* sin conexión con la interfaz: se queda el modelo por defecto */
+  }
+}
+
+function segundos(valor) {
+  return valor.toLocaleString("es-ES", { maximumFractionDigits: 3 });
+}
 
 function euros(centimos) {
   return moneda.format(centimos / 100);
@@ -68,10 +90,11 @@ function mostrar(datos) {
     resultado.append(piezas);
   }
   const explicacion = elemento("div", "", "result-block");
+  const tiempos = elemento("p", `Modelo: ${datos.modelo} · Qwen: ${segundos(datos.segundos_qwen)} s · Clingo: ${segundos(datos.segundos_clingo)} s`, "tiempos");
   explicacion.append(elemento("h3", encontrada ? "Por qué esta configuración" : "Qué limita la búsqueda"), lista(datos.explicacion));
   const interpretacion = elemento("details", "", "result-block");
   interpretacion.append(elemento("summary", "Cómo se interpretó tu búsqueda"), lista(datos.interpretacion));
-  resultado.append(explicacion, interpretacion);
+  resultado.append(explicacion, interpretacion, tiempos);
   resultado.hidden = false;
   titulo.focus({ preventScroll: true });
   const reducirMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -94,6 +117,8 @@ ejemplos.addEventListener("click", (evento) => {
 });
 
 consulta.addEventListener("input", cancelarPresupuesto);
+selectorModelo.addEventListener("change", cancelarPresupuesto);
+cargarModelos();
 consulta.addEventListener("keydown", (evento) => {
   if (evento.key === "Enter" && !evento.shiftKey && !evento.isComposing) {
     evento.preventDefault();
@@ -105,7 +130,7 @@ form.addEventListener("submit", async (evento) => {
   evento.preventDefault();
   const texto = consulta.value.trim();
   if (!texto || form.getAttribute("aria-busy") === "true") return;
-  const entrada = { texto };
+  const entrada = { texto, modelo: selectorModelo.value || undefined };
   if (!extra.hidden) entrada.presupuesto = presupuesto.value.trim();
 
   const controles = form.querySelectorAll("button, textarea, input");

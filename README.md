@@ -68,6 +68,9 @@ Frase del usuario ──► Qwen (interpreta) ──► comprobaciones en Python
 # Escalabilidad de Clingo (no necesita LM Studio; unos 20-30 minutos)
 .\.venv\Scripts\python.exe .\escalabilidad.py
 ```
+### Interfaz gráfica
+
+Con LM Studio en marcha, doble clic en `Abrir_configurador.bat` (o `.\.venv\Scripts\python.exe .\app_web.py`). Se abre en el navegador en `http://127.0.0.1:8765`. El modelo se elige en el desplegable de arriba a la derecha.
 
 ## Metodología de evaluación
 
