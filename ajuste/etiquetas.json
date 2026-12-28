@@ -1,0 +1,7571 @@
+[
+{
+"id": 1,
+"etiqueta": {
+"presupuesto_max_eur": 2050,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 2,
+"etiqueta": {
+"presupuesto_max_eur": 2100,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 3,
+"etiqueta": {
+"presupuesto_max_eur": 2150,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 4,
+"etiqueta": {
+"presupuesto_max_eur": 2900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 5,
+"etiqueta": {
+"presupuesto_max_eur": 1600,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 6,
+"etiqueta": {
+"presupuesto_max_eur": 1750,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 24,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 7,
+"etiqueta": {
+"presupuesto_max_eur": 1500,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 8,
+"etiqueta": {
+"presupuesto_max_eur": 3000,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 9,
+"etiqueta": {
+"presupuesto_max_eur": 2800,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 10,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 11,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": "amd",
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 12,
+"etiqueta": {
+"presupuesto_max_eur": 2550,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 13,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 14,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 15,
+"etiqueta": {
+"presupuesto_max_eur": 650,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 16,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 17,
+"etiqueta": {
+"presupuesto_max_eur": 2950,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 18,
+"etiqueta": {
+"presupuesto_max_eur": 1750,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 19,
+"etiqueta": {
+"presupuesto_max_eur": 1100,
+"ram_min_gb": 16,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 20,
+"etiqueta": {
+"presupuesto_max_eur": 850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 21,
+"etiqueta": {
+"presupuesto_max_eur": 700,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 22,
+"etiqueta": {
+"presupuesto_max_eur": 1050,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 23,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 24,
+"etiqueta": {
+"presupuesto_max_eur": 500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 25,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 26,
+"etiqueta": {
+"presupuesto_max_eur": 1000,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 4000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 27,
+"etiqueta": {
+"presupuesto_max_eur": 400,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 28,
+"etiqueta": {
+"presupuesto_max_eur": 3300,
+"ram_min_gb": 16,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 29,
+"etiqueta": {
+"presupuesto_max_eur": 3050,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 30,
+"etiqueta": {
+"presupuesto_max_eur": 2400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 31,
+"etiqueta": {
+"presupuesto_max_eur": 2249.05,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 32,
+"etiqueta": {
+"presupuesto_max_eur": 450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 33,
+"etiqueta": {
+"presupuesto_max_eur": 750,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 34,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 35,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 36,
+"etiqueta": {
+"presupuesto_max_eur": 600,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 37,
+"etiqueta": {
+"presupuesto_max_eur": 1150,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 38,
+"etiqueta": {
+"presupuesto_max_eur": 1350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 39,
+"etiqueta": {
+"presupuesto_max_eur": 2200,
+"ram_min_gb": 16,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 40,
+"etiqueta": {
+"presupuesto_max_eur": 450,
+"ram_min_gb": 16,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 41,
+"etiqueta": {
+"presupuesto_max_eur": 3400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 42,
+"etiqueta": {
+"presupuesto_max_eur": 1150,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 43,
+"etiqueta": {
+"presupuesto_max_eur": 1649.9,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": 24,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 44,
+"etiqueta": {
+"presupuesto_max_eur": 1000,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 45,
+"etiqueta": {
+"presupuesto_max_eur": 1750,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 46,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 47,
+"etiqueta": {
+"presupuesto_max_eur": 3050,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 48,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 24,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 49,
+"etiqueta": {
+"presupuesto_max_eur": 1300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 50,
+"etiqueta": {
+"presupuesto_max_eur": 2650,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 51,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 52,
+"etiqueta": {
+"presupuesto_max_eur": 1100,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 53,
+"etiqueta": {
+"presupuesto_max_eur": 550,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "intel",
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 54,
+"etiqueta": {
+"presupuesto_max_eur": 3100,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 55,
+"etiqueta": {
+"presupuesto_max_eur": 1400,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 56,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 57,
+"etiqueta": {
+"presupuesto_max_eur": 3350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 24,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 58,
+"etiqueta": {
+"presupuesto_max_eur": 700,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 59,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 60,
+"etiqueta": {
+"presupuesto_max_eur": 3200,
+"ram_min_gb": 16,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 61,
+"etiqueta": {
+"presupuesto_max_eur": 849.95,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 62,
+"etiqueta": {
+"presupuesto_max_eur": 1250,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 63,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 64,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 65,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 66,
+"etiqueta": {
+"presupuesto_max_eur": 2150,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 67,
+"etiqueta": {
+"presupuesto_max_eur": 3400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 68,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 8,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 69,
+"etiqueta": {
+"presupuesto_max_eur": 2300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 70,
+"etiqueta": {
+"presupuesto_max_eur": 3300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 71,
+"etiqueta": {
+"presupuesto_max_eur": 3099.99,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 72,
+"etiqueta": {
+"presupuesto_max_eur": 2250,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 73,
+"etiqueta": {
+"presupuesto_max_eur": 2800,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 74,
+"etiqueta": {
+"presupuesto_max_eur": 600,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 75,
+"etiqueta": {
+"presupuesto_max_eur": 1050,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 76,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 77,
+"etiqueta": {
+"presupuesto_max_eur": 2150,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 78,
+"etiqueta": {
+"presupuesto_max_eur": 2049.5,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 79,
+"etiqueta": {
+"presupuesto_max_eur": 450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 80,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 81,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 12,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 82,
+"etiqueta": {
+"presupuesto_max_eur": 3400,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 83,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 84,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 85,
+"etiqueta": {
+"presupuesto_max_eur": 1100,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 86,
+"etiqueta": {
+"presupuesto_max_eur": 1450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 87,
+"etiqueta": {
+"presupuesto_max_eur": 1800,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 88,
+"etiqueta": {
+"presupuesto_max_eur": 2000,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 89,
+"etiqueta": {
+"presupuesto_max_eur": 400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 90,
+"etiqueta": {
+"presupuesto_max_eur": 3450,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 91,
+"etiqueta": {
+"presupuesto_max_eur": 650,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 92,
+"etiqueta": {
+"presupuesto_max_eur": 2149.5,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 93,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": 16,
+"ram_preferida_gb": 32,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 94,
+"etiqueta": {
+"presupuesto_max_eur": 3400,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 95,
+"etiqueta": {
+"presupuesto_max_eur": 2100,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 96,
+"etiqueta": {
+"presupuesto_max_eur": 2300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 97,
+"etiqueta": {
+"presupuesto_max_eur": 1750,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 98,
+"etiqueta": {
+"presupuesto_max_eur": 700,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 99,
+"etiqueta": {
+"presupuesto_max_eur": 1200,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 100,
+"etiqueta": {
+"presupuesto_max_eur": 550,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 101,
+"etiqueta": {
+"presupuesto_max_eur": 2800,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 102,
+"etiqueta": {
+"presupuesto_max_eur": 750,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 103,
+"etiqueta": {
+"presupuesto_max_eur": 3500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 104,
+"etiqueta": {
+"presupuesto_max_eur": 3350,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 105,
+"etiqueta": {
+"presupuesto_max_eur": 2349.99,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 4000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 106,
+"etiqueta": {
+"presupuesto_max_eur": 2500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 107,
+"etiqueta": {
+"presupuesto_max_eur": 800,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 108,
+"etiqueta": {
+"presupuesto_max_eur": 2600,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 109,
+"etiqueta": {
+"presupuesto_max_eur": 2000,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 110,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": 4000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 111,
+"etiqueta": {
+"presupuesto_max_eur": 850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 112,
+"etiqueta": {
+"presupuesto_max_eur": 2900,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 113,
+"etiqueta": {
+"presupuesto_max_eur": 1350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": 24,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 114,
+"etiqueta": {
+"presupuesto_max_eur": 1350,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 115,
+"etiqueta": {
+"presupuesto_max_eur": 2300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 116,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 117,
+"etiqueta": {
+"presupuesto_max_eur": 2450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 118,
+"etiqueta": {
+"presupuesto_max_eur": 1700,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 119,
+"etiqueta": {
+"presupuesto_max_eur": 1200,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 120,
+"etiqueta": {
+"presupuesto_max_eur": 699.05,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 121,
+"etiqueta": {
+"presupuesto_max_eur": 2150,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 122,
+"etiqueta": {
+"presupuesto_max_eur": 1600,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 24,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 123,
+"etiqueta": {
+"presupuesto_max_eur": 2250,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": 16,
+"vram_preferida_gb": 24,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 124,
+"etiqueta": {
+"presupuesto_max_eur": 1650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 125,
+"etiqueta": {
+"presupuesto_max_eur": 1450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 126,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 4000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 127,
+"etiqueta": {
+"presupuesto_max_eur": 2800,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 128,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 129,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 130,
+"etiqueta": {
+"presupuesto_max_eur": 3450,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 131,
+"etiqueta": {
+"presupuesto_max_eur": 3500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 132,
+"etiqueta": {
+"presupuesto_max_eur": 2800,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": "edicion",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 133,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 134,
+"etiqueta": {
+"presupuesto_max_eur": 2250,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 135,
+"etiqueta": {
+"presupuesto_max_eur": 2950,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 136,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 24,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 137,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 138,
+"etiqueta": {
+"presupuesto_max_eur": 2199.95,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 139,
+"etiqueta": {
+"presupuesto_max_eur": 500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 140,
+"etiqueta": {
+"presupuesto_max_eur": 2200,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 4000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 141,
+"etiqueta": {
+"presupuesto_max_eur": 1300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 24,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 142,
+"etiqueta": {
+"presupuesto_max_eur": 1500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 143,
+"etiqueta": {
+"presupuesto_max_eur": 1150,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 144,
+"etiqueta": {
+"presupuesto_max_eur": 3150,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 145,
+"etiqueta": {
+"presupuesto_max_eur": 2050,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 146,
+"etiqueta": {
+"presupuesto_max_eur": 1250,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 147,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 148,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 149,
+"etiqueta": {
+"presupuesto_max_eur": 2750,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 150,
+"etiqueta": {
+"presupuesto_max_eur": 2850,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 151,
+"etiqueta": {
+"presupuesto_max_eur": 3450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 152,
+"etiqueta": {
+"presupuesto_max_eur": 2850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 153,
+"etiqueta": {
+"presupuesto_max_eur": 3150,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 154,
+"etiqueta": {
+"presupuesto_max_eur": 1549.5,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 16,
+"uso": "edicion",
+"marca_cpu": "intel",
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 155,
+"etiqueta": {
+"presupuesto_max_eur": 1250,
+"ram_min_gb": 16,
+"ram_preferida_gb": 32,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 156,
+"etiqueta": {
+"presupuesto_max_eur": 3150,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 157,
+"etiqueta": {
+"presupuesto_max_eur": 749.95,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 158,
+"etiqueta": {
+"presupuesto_max_eur": 1800,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 159,
+"etiqueta": {
+"presupuesto_max_eur": 1750,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 160,
+"etiqueta": {
+"presupuesto_max_eur": 2900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 161,
+"etiqueta": {
+"presupuesto_max_eur": 950,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 162,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 163,
+"etiqueta": {
+"presupuesto_max_eur": 3300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 164,
+"etiqueta": {
+"presupuesto_max_eur": 1050,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 165,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 166,
+"etiqueta": {
+"presupuesto_max_eur": 3300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 167,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 168,
+"etiqueta": {
+"presupuesto_max_eur": 1750,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 169,
+"etiqueta": {
+"presupuesto_max_eur": 3300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 170,
+"etiqueta": {
+"presupuesto_max_eur": 3050,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 171,
+"etiqueta": {
+"presupuesto_max_eur": 2950,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 172,
+"etiqueta": {
+"presupuesto_max_eur": 2750,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 173,
+"etiqueta": {
+"presupuesto_max_eur": 3499.9,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 174,
+"etiqueta": {
+"presupuesto_max_eur": 1900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 175,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 176,
+"etiqueta": {
+"presupuesto_max_eur": 500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 177,
+"etiqueta": {
+"presupuesto_max_eur": 2650,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 178,
+"etiqueta": {
+"presupuesto_max_eur": 1649.1,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 179,
+"etiqueta": {
+"presupuesto_max_eur": 1700,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 180,
+"etiqueta": {
+"presupuesto_max_eur": 1100,
+"ram_min_gb": 16,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 181,
+"etiqueta": {
+"presupuesto_max_eur": 1050,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 182,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 183,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 184,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 185,
+"etiqueta": {
+"presupuesto_max_eur": 2900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 186,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 187,
+"etiqueta": {
+"presupuesto_max_eur": 1400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 188,
+"etiqueta": {
+"presupuesto_max_eur": 1550,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 189,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 190,
+"etiqueta": {
+"presupuesto_max_eur": 1900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 12,
+"uso": "edicion",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 191,
+"etiqueta": {
+"presupuesto_max_eur": 3050,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 192,
+"etiqueta": {
+"presupuesto_max_eur": 3250,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 193,
+"etiqueta": {
+"presupuesto_max_eur": 1949.99,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 194,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 195,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 196,
+"etiqueta": {
+"presupuesto_max_eur": 2700,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 24,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 197,
+"etiqueta": {
+"presupuesto_max_eur": 2799.9,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 198,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": "intel",
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 199,
+"etiqueta": {
+"presupuesto_max_eur": 1400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "amd",
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 200,
+"etiqueta": {
+"presupuesto_max_eur": 3500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 201,
+"etiqueta": {
+"presupuesto_max_eur": 2600,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 202,
+"etiqueta": {
+"presupuesto_max_eur": 1299.5,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": 16,
+"vram_preferida_gb": 24,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 203,
+"etiqueta": {
+"presupuesto_max_eur": 450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 204,
+"etiqueta": {
+"presupuesto_max_eur": 3000,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 205,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 206,
+"etiqueta": {
+"presupuesto_max_eur": 1800,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 207,
+"etiqueta": {
+"presupuesto_max_eur": 2550,
+"ram_min_gb": null,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 208,
+"etiqueta": {
+"presupuesto_max_eur": 2600,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 209,
+"etiqueta": {
+"presupuesto_max_eur": 3500,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 210,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 211,
+"etiqueta": {
+"presupuesto_max_eur": 3450,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 212,
+"etiqueta": {
+"presupuesto_max_eur": 3299.9,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 213,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 214,
+"etiqueta": {
+"presupuesto_max_eur": 2050,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 215,
+"etiqueta": {
+"presupuesto_max_eur": 1250,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 216,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 217,
+"etiqueta": {
+"presupuesto_max_eur": 549.99,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 218,
+"etiqueta": {
+"presupuesto_max_eur": 2950,
+"ram_min_gb": 16,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 219,
+"etiqueta": {
+"presupuesto_max_eur": 2200,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 220,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 221,
+"etiqueta": {
+"presupuesto_max_eur": 3500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 222,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 223,
+"etiqueta": {
+"presupuesto_max_eur": 2650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 224,
+"etiqueta": {
+"presupuesto_max_eur": 1400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 225,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 226,
+"etiqueta": {
+"presupuesto_max_eur": 2849.9,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 227,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 228,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 229,
+"etiqueta": {
+"presupuesto_max_eur": 2900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 230,
+"etiqueta": {
+"presupuesto_max_eur": 1200,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 231,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 232,
+"etiqueta": {
+"presupuesto_max_eur": 2100,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 233,
+"etiqueta": {
+"presupuesto_max_eur": 650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 234,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 235,
+"etiqueta": {
+"presupuesto_max_eur": 2850,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 236,
+"etiqueta": {
+"presupuesto_max_eur": 1449.9,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 237,
+"etiqueta": {
+"presupuesto_max_eur": 800,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 238,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 239,
+"etiqueta": {
+"presupuesto_max_eur": 3150,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 240,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 241,
+"etiqueta": {
+"presupuesto_max_eur": 1250,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 242,
+"etiqueta": {
+"presupuesto_max_eur": 400,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 243,
+"etiqueta": {
+"presupuesto_max_eur": 1050,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 244,
+"etiqueta": {
+"presupuesto_max_eur": 1250,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 245,
+"etiqueta": {
+"presupuesto_max_eur": 3250,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 246,
+"etiqueta": {
+"presupuesto_max_eur": 2400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 247,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 248,
+"etiqueta": {
+"presupuesto_max_eur": 3300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 249,
+"etiqueta": {
+"presupuesto_max_eur": 2000,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 12,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 250,
+"etiqueta": {
+"presupuesto_max_eur": 3450,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 251,
+"etiqueta": {
+"presupuesto_max_eur": 2100,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 252,
+"etiqueta": {
+"presupuesto_max_eur": 2999.95,
+"ram_min_gb": 8,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 253,
+"etiqueta": {
+"presupuesto_max_eur": 750,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 254,
+"etiqueta": {
+"presupuesto_max_eur": 1500,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 255,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 256,
+"etiqueta": {
+"presupuesto_max_eur": 2700,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 257,
+"etiqueta": {
+"presupuesto_max_eur": 1450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 258,
+"etiqueta": {
+"presupuesto_max_eur": 2650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 259,
+"etiqueta": {
+"presupuesto_max_eur": 3200,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 260,
+"etiqueta": {
+"presupuesto_max_eur": 2650,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 261,
+"etiqueta": {
+"presupuesto_max_eur": 3050,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": "edicion",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 262,
+"etiqueta": {
+"presupuesto_max_eur": 2250,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 263,
+"etiqueta": {
+"presupuesto_max_eur": 1800,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 264,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 265,
+"etiqueta": {
+"presupuesto_max_eur": 1700,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 266,
+"etiqueta": {
+"presupuesto_max_eur": 1049.5,
+"ram_min_gb": 8,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 267,
+"etiqueta": {
+"presupuesto_max_eur": 1649.1,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 268,
+"etiqueta": {
+"presupuesto_max_eur": 749.1,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "intel",
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 269,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 270,
+"etiqueta": {
+"presupuesto_max_eur": 1450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 271,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 272,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 273,
+"etiqueta": {
+"presupuesto_max_eur": 2650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 274,
+"etiqueta": {
+"presupuesto_max_eur": 2550,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 275,
+"etiqueta": {
+"presupuesto_max_eur": 1600,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 276,
+"etiqueta": {
+"presupuesto_max_eur": 3050,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 277,
+"etiqueta": {
+"presupuesto_max_eur": 3400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 278,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 279,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 280,
+"etiqueta": {
+"presupuesto_max_eur": 3000,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 12,
+"uso": "ofimatica",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 281,
+"etiqueta": {
+"presupuesto_max_eur": 2850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 282,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 283,
+"etiqueta": {
+"presupuesto_max_eur": 2150,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": 24,
+"uso": "ofimatica",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 284,
+"etiqueta": {
+"presupuesto_max_eur": 3250,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 285,
+"etiqueta": {
+"presupuesto_max_eur": 3400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 286,
+"etiqueta": {
+"presupuesto_max_eur": 1300,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 287,
+"etiqueta": {
+"presupuesto_max_eur": 2500,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 288,
+"etiqueta": {
+"presupuesto_max_eur": 800,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 289,
+"etiqueta": {
+"presupuesto_max_eur": 1350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 290,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 291,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 292,
+"etiqueta": {
+"presupuesto_max_eur": 2650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 293,
+"etiqueta": {
+"presupuesto_max_eur": 2550,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": 16,
+"vram_preferida_gb": 24,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 294,
+"etiqueta": {
+"presupuesto_max_eur": 2900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 295,
+"etiqueta": {
+"presupuesto_max_eur": 650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 296,
+"etiqueta": {
+"presupuesto_max_eur": 450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 297,
+"etiqueta": {
+"presupuesto_max_eur": 1550,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 298,
+"etiqueta": {
+"presupuesto_max_eur": 2400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 299,
+"etiqueta": {
+"presupuesto_max_eur": 1300,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 300,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 301,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 302,
+"etiqueta": {
+"presupuesto_max_eur": 2950,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 303,
+"etiqueta": {
+"presupuesto_max_eur": 2150,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "muy coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 304,
+"etiqueta": {
+"presupuesto_max_eur": 1200,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 305,
+"etiqueta": {
+"presupuesto_max_eur": 1900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 306,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 307,
+"etiqueta": {
+"presupuesto_max_eur": 400,
+"ram_min_gb": 8,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 308,
+"etiqueta": {
+"presupuesto_max_eur": 550,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 309,
+"etiqueta": {
+"presupuesto_max_eur": 1300,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 310,
+"etiqueta": {
+"presupuesto_max_eur": 3100,
+"ram_min_gb": 8,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 311,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 312,
+"etiqueta": {
+"presupuesto_max_eur": 450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 313,
+"etiqueta": {
+"presupuesto_max_eur": 650,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 314,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 315,
+"etiqueta": {
+"presupuesto_max_eur": 1150,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 316,
+"etiqueta": {
+"presupuesto_max_eur": 950,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 317,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 318,
+"etiqueta": {
+"presupuesto_max_eur": 1150,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 319,
+"etiqueta": {
+"presupuesto_max_eur": 1900,
+"ram_min_gb": null,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 320,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 4000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 321,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 322,
+"etiqueta": {
+"presupuesto_max_eur": 1950,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 323,
+"etiqueta": {
+"presupuesto_max_eur": 400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 324,
+"etiqueta": {
+"presupuesto_max_eur": 550,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 325,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 326,
+"etiqueta": {
+"presupuesto_max_eur": 2750,
+"ram_min_gb": null,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 327,
+"etiqueta": {
+"presupuesto_max_eur": 700,
+"ram_min_gb": 16,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 328,
+"etiqueta": {
+"presupuesto_max_eur": 2849.95,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 329,
+"etiqueta": {
+"presupuesto_max_eur": 3200,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 330,
+"etiqueta": {
+"presupuesto_max_eur": 2199.95,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 331,
+"etiqueta": {
+"presupuesto_max_eur": 2100,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 332,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": "amd",
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 333,
+"etiqueta": {
+"presupuesto_max_eur": 1149.5,
+"ram_min_gb": 16,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 334,
+"etiqueta": {
+"presupuesto_max_eur": 1949.9,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 335,
+"etiqueta": {
+"presupuesto_max_eur": 700,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 336,
+"etiqueta": {
+"presupuesto_max_eur": 500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 337,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 338,
+"etiqueta": {
+"presupuesto_max_eur": 2700,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 339,
+"etiqueta": {
+"presupuesto_max_eur": 2300,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 340,
+"etiqueta": {
+"presupuesto_max_eur": 1000,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 341,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 342,
+"etiqueta": {
+"presupuesto_max_eur": 2299.95,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 343,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 344,
+"etiqueta": {
+"presupuesto_max_eur": 1650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 345,
+"etiqueta": {
+"presupuesto_max_eur": 2800,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 346,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 347,
+"etiqueta": {
+"presupuesto_max_eur": 2550,
+"ram_min_gb": 8,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": "edicion",
+"marca_cpu": "amd",
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 348,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 349,
+"etiqueta": {
+"presupuesto_max_eur": 1600,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": 24,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 350,
+"etiqueta": {
+"presupuesto_max_eur": 3300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 351,
+"etiqueta": {
+"presupuesto_max_eur": 1949.9,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 352,
+"etiqueta": {
+"presupuesto_max_eur": 549.99,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 353,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 354,
+"etiqueta": {
+"presupuesto_max_eur": 2950,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 355,
+"etiqueta": {
+"presupuesto_max_eur": 2950,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": 8,
+"vram_preferida_gb": 16,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 356,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 1500,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 357,
+"etiqueta": {
+"presupuesto_max_eur": 1600,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 358,
+"etiqueta": {
+"presupuesto_max_eur": 3300,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 359,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 360,
+"etiqueta": {
+"presupuesto_max_eur": 450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 361,
+"etiqueta": {
+"presupuesto_max_eur": 2300,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 4000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 362,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 363,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 364,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 365,
+"etiqueta": {
+"presupuesto_max_eur": 1650,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 366,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": 8,
+"vram_preferida_gb": 24,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 367,
+"etiqueta": {
+"presupuesto_max_eur": 1750,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 368,
+"etiqueta": {
+"presupuesto_max_eur": 3050,
+"ram_min_gb": 16,
+"ram_preferida_gb": 32,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 369,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": 8,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 370,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 371,
+"etiqueta": {
+"presupuesto_max_eur": 600,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 372,
+"etiqueta": {
+"presupuesto_max_eur": 1100,
+"ram_min_gb": 8,
+"ram_preferida_gb": 16,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 373,
+"etiqueta": {
+"presupuesto_max_eur": 2250,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 374,
+"etiqueta": {
+"presupuesto_max_eur": 1200,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 375,
+"etiqueta": {
+"presupuesto_max_eur": 1400,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 376,
+"etiqueta": {
+"presupuesto_max_eur": 1450,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 377,
+"etiqueta": {
+"presupuesto_max_eur": 400,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 378,
+"etiqueta": {
+"presupuesto_max_eur": 1450,
+"ram_min_gb": 32,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 379,
+"etiqueta": {
+"presupuesto_max_eur": 400,
+"ram_min_gb": 8,
+"ram_preferida_gb": 32,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 4000,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar...",
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 380,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 381,
+"etiqueta": {
+"presupuesto_max_eur": 2700,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1000,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 382,
+"etiqueta": {
+"presupuesto_max_eur": 650,
+"ram_min_gb": null,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 383,
+"etiqueta": {
+"presupuesto_max_eur": 2700,
+"ram_min_gb": null,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 384,
+"etiqueta": {
+"presupuesto_max_eur": 1550,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 385,
+"etiqueta": {
+"presupuesto_max_eur": 950,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 24,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 386,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 16,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 387,
+"etiqueta": {
+"presupuesto_max_eur": 1450,
+"ram_min_gb": 8,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 388,
+"etiqueta": {
+"presupuesto_max_eur": 2750,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 389,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 390,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 4000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 391,
+"etiqueta": {
+"presupuesto_max_eur": 2650,
+"ram_min_gb": 8,
+"ram_preferida_gb": 16,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 392,
+"etiqueta": {
+"presupuesto_max_eur": 799.5,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": "edicion",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 393,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": 16,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 394,
+"etiqueta": {
+"presupuesto_max_eur": 2749.99,
+"ram_min_gb": null,
+"ram_preferida_gb": 8,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 395,
+"etiqueta": {
+"presupuesto_max_eur": 2350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 396,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 1500,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 397,
+"etiqueta": {
+"presupuesto_max_eur": 1850,
+"ram_min_gb": 32,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 398,
+"etiqueta": {
+"presupuesto_max_eur": 850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 399,
+"etiqueta": {
+"presupuesto_max_eur": 2500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno"
+]
+},
+{
+"id": 400,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 401,
+"etiqueta": {
+"presupuesto_max_eur": 3350,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 402,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "amd",
+"marca_gpu": "amd"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 403,
+"etiqueta": {
+"presupuesto_max_eur": 900,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": 500,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 404,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 16,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 405,
+"etiqueta": {
+"presupuesto_max_eur": 1200,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 406,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 407,
+"etiqueta": {
+"presupuesto_max_eur": 1200,
+"ram_min_gb": 64,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": "nvidia"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 408,
+"etiqueta": {
+"presupuesto_max_eur": 1250,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": 16,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 409,
+"etiqueta": {
+"presupuesto_max_eur": 2250,
+"ram_min_gb": 16,
+"ram_preferida_gb": 64,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": "ofimatica",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 410,
+"etiqueta": {
+"presupuesto_max_eur": 1500,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": "juegos",
+"marca_cpu": null,
+"marca_gpu": "intel"
+},
+"estilo": "coloquial",
+"extras": [
+"nombra la marca por la gama (RTX/GeForce, Radeon, Arc)"
+]
+},
+{
+"id": 411,
+"etiqueta": {
+"presupuesto_max_eur": 1599.1,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": "ofimatica",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": []
+},
+{
+"id": 412,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 12,
+"uso": "ofimatica",
+"marca_cpu": "amd",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 413,
+"etiqueta": {
+"presupuesto_max_eur": 2450,
+"ram_min_gb": 8,
+"ram_preferida_gb": 64,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"añade algo que el sistema no representa (WiFi, RGB, silencio, monitor, Bluetooth, tamaño de caja...)"
+]
+},
+{
+"id": 414,
+"etiqueta": {
+"presupuesto_max_eur": 1449.5,
+"ram_min_gb": 8,
+"ram_preferida_gb": 32,
+"ssd_min_gb": 2000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 16,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": []
+},
+{
+"id": 415,
+"etiqueta": {
+"presupuesto_max_eur": 850,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 416,
+"etiqueta": {
+"presupuesto_max_eur": 3050,
+"ram_min_gb": 8,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": 2000,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"nombra la marca por la gama (Ryzen, Core i5/i7)"
+]
+},
+{
+"id": 417,
+"etiqueta": {
+"presupuesto_max_eur": null,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": null,
+"vram_preferida_gb": 8,
+"uso": "juegos",
+"marca_cpu": "intel",
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 418,
+"etiqueta": {
+"presupuesto_max_eur": 1300,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 1000,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": [
+"menciona un uso que no es de los tres (programar, streaming, servidor, minar...) o ninguno",
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+},
+{
+"id": 419,
+"etiqueta": {
+"presupuesto_max_eur": 1450,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": null,
+"ssd_preferido_gb": null,
+"vram_min_gb": 12,
+"vram_preferida_gb": 24,
+"uso": "edicion",
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "muy coloquial",
+"extras": []
+},
+{
+"id": 420,
+"etiqueta": {
+"presupuesto_max_eur": 2700,
+"ram_min_gb": null,
+"ram_preferida_gb": null,
+"ssd_min_gb": 500,
+"ssd_preferido_gb": null,
+"vram_min_gb": 8,
+"vram_preferida_gb": null,
+"uso": null,
+"marca_cpu": null,
+"marca_gpu": null
+},
+"estilo": "formal",
+"extras": [
+"formato raro: cifras en palabras, «1,5k», «un tera», «gigas», puntos de millar..."
+]
+}
+]
