@@ -7,6 +7,7 @@ el tiempo de instanciación (grounding) y de resolución. No usa Qwen ni LM Stud
 Uso (en la carpeta del proyecto):
   .\\.venv\\Scripts\\python.exe .\\escalabilidad.py
   .\\.venv\\Scripts\\python.exe .\\escalabilidad.py --tamanos 51 100 250 --repeticiones 1   (prueba rápida)
+  .\\.venv\\Scripts\\python.exe .\\escalabilidad.py --poda   (quita antes las piezas dominadas, ver podar.py)
 """
 
 import argparse
@@ -20,6 +21,8 @@ import clingo
 from openpyxl import Workbook
 from openpyxl.chart import Reference, ScatterChart, Series
 from openpyxl.styles import Alignment, Font, PatternFill
+
+from podar import podar
 
 CARPETA = Path(__file__).resolve().parent
 REGLAS = (CARPETA / "reglas.lp").read_text(encoding="utf-8")
@@ -156,7 +159,7 @@ def guardar(filas, ruta, limite):
 
     cab = ["Catálogo", "Semilla", "Piezas", "CPU", "Placas", "RAM", "SSD", "Gráficas", "Fuentes", "Cajas",
            "Combinaciones posibles", "Petición", "Estado", "Átomos", "Reglas", "Grounding (s)", "Resolución (s)", "Total (s)",
-           "Hasta la mejor solución (s)"]
+           "Hasta la mejor solución (s)", "Piezas tras la poda", "Poda (s)"]
     for j, texto in enumerate(cab, 1):
         c = detalle.cell(1, j, texto)
         c.font, c.fill = Font(name=FUENTE, bold=True), gris
@@ -166,12 +169,13 @@ def guardar(filas, ruta, limite):
     detalle.column_dimensions["K"].width = 22
     for i, f in enumerate(filas, 2):
         valores = [f["catalogo"], f["semilla"], f["piezas"], *f["n"].values(), f["combinaciones"], f["peticion"],
-                   f["estado"], f["atomos"], f["reglas"], f["grounding"], f["resolucion"], None, f["mejor"]]
+                   f["estado"], f["atomos"], f["reglas"], f["grounding"], f["resolucion"], None, f["mejor"],
+                   f["tras_poda"], f["poda"]]
         for j, v in enumerate(valores, 1):
             detalle.cell(i, j, v).font = Font(name=FUENTE)
         detalle.cell(i, 18, f"=P{i}+Q{i}").font = Font(name=FUENTE)
         detalle.cell(i, 11).number_format = "#,##0"
-        for col in (16, 17, 18, 19):
+        for col in (16, 17, 18, 19, 21):
             detalle.cell(i, col).number_format = "0.000"
     detalle.freeze_panes = "A2"
     ultima = len(filas) + 1
@@ -183,7 +187,7 @@ def guardar(filas, ruta, limite):
     resumen["A2"].font = Font(name=FUENTE, italic=True, color="595959")
     cab = ["Piezas", "Combinaciones posibles", "Átomos (mediana)", "Grounding (s, mediana)", "Resolución (s, mediana)",
            "Total (s, mediana)", "Total (s, máximo)", "Hasta la mejor solución (s, mediana)",
-           "Óptimos o sin solución demostrados", "Ejecuciones"]
+           "Óptimos o sin solución demostrados", "Ejecuciones", "Piezas tras la poda (mediana)", "Poda (s, mediana)"]
     for j, texto in enumerate(cab, 1):
         c = resumen.cell(4, j, texto)
         c.font, c.fill = Font(name=FUENTE, bold=True), gris
@@ -207,11 +211,12 @@ def guardar(filas, ruta, limite):
                    statistics.median(f["resolucion"] for f in g),
                    statistics.median(totales), max(totales),
                    statistics.median([f["mejor"] for f in g if f["mejor"] is not None] or [0]),
-                   sum(f["estado"] in ("óptimo", "sin solución") for f in g), len(g)]
+                   sum(f["estado"] in ("óptimo", "sin solución") for f in g), len(g),
+                   statistics.median(f["tras_poda"] for f in g), statistics.median(f["poda"] for f in g)]
         for j, v in enumerate(valores, 1):
             c = resumen.cell(k, j, v)
             c.font = Font(name=FUENTE)
-            c.number_format = "#,##0" if j in (2, 3) else "0.000" if j in (4, 5, 6, 7, 8) else "General"
+            c.number_format = "#,##0" if j in (2, 3) else "0.000" if j in (4, 5, 6, 7, 8, 12) else "General"
     fin = 4 + len(grupos)
 
     # Gráfica: tiempo total (mediana) frente al número de piezas, solo catálogos sintéticos.
@@ -243,6 +248,8 @@ def main():
     parser.add_argument("--tamanos", type=int, nargs="+", default=[51, 100, 250, 500, 1000, 2000])
     parser.add_argument("--repeticiones", type=int, default=3, help="Catálogos distintos (semillas) por tamaño.")
     parser.add_argument("--limite", type=int, default=60, help="Segundos máximos por resolución.")
+    parser.add_argument("--poda", action="store_true",
+                        help="Quita las piezas dominadas (podar.py) antes de llamar a Clingo.")
     opciones = parser.parse_args()
 
     filas = []
@@ -256,19 +263,29 @@ def main():
             texto, n = catalogo_sintetico(tamano, semilla)
             casos.append(("sintético", semilla, texto, n))
 
-    print(f"{len(casos)} catálogos × {len(PETICIONES)} peticiones. Límite: {opciones.limite} s por resolución.\n")
+    print(f"{len(casos)} catálogos × {len(PETICIONES)} peticiones. Límite: {opciones.limite} s por resolución."
+          f" Poda de piezas dominadas: {'sí' if opciones.poda else 'no'}.\n")
     for cat, semilla, texto, n in casos:
         piezas = sum(n.values())
+        tras_poda, segundos_poda = piezas, 0.0
+        if opciones.poda:
+            inicio = time.perf_counter()
+            texto, eliminadas = podar(texto)
+            segundos_poda = time.perf_counter() - inicio
+            tras_poda = piezas - len(eliminadas)
+            print(f"{cat:>9} {piezas:>5} piezas (semilla {semilla}) · poda: quedan {tras_poda} piezas en {segundos_poda:.3f} s")
         for nombre, peticion in PETICIONES.items():
             g, s, m, estado, atomos, reglas = medir(texto, peticion, opciones.limite)
             filas.append({"catalogo": cat, "semilla": semilla, "piezas": piezas, "n": n,
                           "combinaciones": combinaciones(n), "peticion": nombre, "estado": estado,
                           "atomos": atomos, "reglas": reglas, "grounding": round(g, 4), "resolucion": round(s, 4),
-                          "mejor": None if m is None else round(m, 4)})
+                          "mejor": None if m is None else round(m, 4),
+                          "tras_poda": tras_poda, "poda": round(segundos_poda, 4)})
             print(f"{cat:>9} {piezas:>5} piezas (semilla {semilla}) · {nombre:<24} · {estado:<16} · "
                   f"grounding {g:7.3f} s · resolución {s:7.3f} s" + ("" if m is None else f" · mejor solución a los {m:.3f} s"))
 
-    ruta = CARPETA / f"resultados_escalabilidad_{datetime.now():%Y%m%d_%H%M}.xlsx"
+    sufijo = "_poda" if opciones.poda else ""
+    ruta = CARPETA / f"resultados_escalabilidad{sufijo}_{datetime.now():%Y%m%d_%H%M}.xlsx"
     guardar(filas, ruta, opciones.limite)
     print(f"\nInforme guardado en: {ruta.name}")
 
