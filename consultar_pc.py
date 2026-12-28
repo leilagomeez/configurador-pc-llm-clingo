@@ -429,8 +429,12 @@ def explicar(peticion, resultado):
             descripcion = describir_preferencia(campo, peticion)
             if alternativa["estado"] != "configuración":
                 frases.append(f"No hay ninguna configuración con {descripcion} que cumpla el presupuesto y el resto de requisitos.")
-            elif len(alternativa["prefs_incumplidas"]) > len(resultado["prefs_incumplidas"]):
-                frases.append(f"Se puede tener {descripcion}, pero obliga a renunciar a otra de tus preferencias.")
+                continue
+            # v4.2: se nombran las preferencias que habría que perder para cumplir esta.
+            perdidas = [c for c in alternativa["prefs_incumplidas"] if c not in resultado["prefs_incumplidas"]]
+            if perdidas:
+                otras = " y ".join(describir_preferencia(c, peticion) for c in perdidas)
+                frases.append(f"Se puede tener {descripcion}, pero obliga a renunciar a {otras}.")
             else:
                 frases.append(f"Hay otra opción con {descripcion}, pero rinde menos o cuesta más que la elegida.")
         return frases
