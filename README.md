@@ -36,7 +36,6 @@ Frase del usuario ──► Qwen (interpreta) ──► comprobaciones en Python
 | `frases_test_b.xlsx` | Test B: 30 frases más coloquiales, usadas solo en la evaluación final. |
 | `resultados/` | Informes de todas las evaluaciones y `resultados_consolidados.xlsx` (resumen, gráficas y escalabilidad). |
 | `v1/` … `v4.1/` | Copia completa de cada versión del sistema, ejecutable por separado. La raíz contiene la versión 4.2. |
-| `archivo/` | Material descartado que se conserva como registro (primer test, anterior al cambio de diseño). |
 
 ## Instalación (Windows, PowerShell)
 
